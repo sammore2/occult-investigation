@@ -8,7 +8,7 @@
   "author": "Rob Sammore",
   "license": "MIT",
   "repository": "https://github.com/sammore2/occult-investigation",
-  "manifest": "https://raw.githubusercontent.com/sammore2/occult-investigation/main/ruleset.json",
+  "manifest": "https://github.com/sammore2/occult-investigation/releases/latest/download/ruleset.json",
   "download": "https://github.com/sammore2/occult-investigation/releases/latest/download/sdr-ocult.zip",
   "description": "OCCULT INVESTIGATION - horror and investigation ruleset for Loom VTT, inspired by Ordem Paranormal RPG. Unofficial content published under the Ordem Paranormal Community License. Code under MIT.",
   "licenseNotice": {
